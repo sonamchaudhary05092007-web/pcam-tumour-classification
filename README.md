@@ -14,19 +14,13 @@ patches as tumour or healthy, using the PatchCamelyon dataset.
 - False alarms: 317 (4.0%)
 
 ## How to run
-1. Open the notebook on Kaggle: [PASTE YOUR KAGGLE LINK]
+1. Open the notebook on Kaggle: [https://www.kaggle.com/code/sonamchaudhary1001/tumor-classification/notebook]
 2. Turn on GPU and Internet, add the dataset
    "Metastatic Tissue Classification - PatchCamelyon" (andrewmvd)
 3. Click Run All
 
 ## Files
 - notebook (.ipynb): full code
-- loss_curve.png: training curve
-- resnet18_pcam_best.pt: trained weights
-- screenshots/: results and example images
-
-## Demo
-[PASTE YOUR VIDEO LINK]
 
 ## Notes
 Seed fixed (42), mixed precision, best checkpoint saved.
